@@ -1,0 +1,12 @@
+name = "v20251104"
+main = "_worker.js"
+compatibility_date = "2025-11-04"
+keep_vars = true
+
+[vars]
+ADMIN = "duanbo"
+CF_ACCOUNT_ID = "28dd32e9af7b8516b30e9c0792b0fce0"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "c8d7625bed9e48be87806734a2f80f00"
